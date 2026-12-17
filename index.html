@@ -283,7 +283,7 @@ function render(){
   $("grid").innerHTML = h;
   $("events").innerHTML = evs.map(ev => {
     const dt = new Date(ev.t);
-    return `<li>${moon(ev.i*90)}<strong>${MAIN[ev.i]}</strong><span class="t">${dt.toLocaleDateString("es",{weekday:"short",day:"numeric",month:"short",timeZone:TZ})}<br>${hora(dt)}</span></li>`;
+    return `<li>${moon(ev.i*90, false, ev.t)}<strong>${MAIN[ev.i]}</strong><span class="t">${dt.toLocaleDateString("es",{weekday:"short",day:"numeric",month:"short",timeZone:TZ})}<br>${hora(dt)}</span></li>`;
   }).join("");
   hero();
 }
